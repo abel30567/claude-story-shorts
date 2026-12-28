@@ -1,0 +1,29 @@
+{
+  "slug": "02-the-last-bus-stop",
+  "title": "The umbrella knew about tomorrow",
+  "format": "object-mystery",
+  "hook_text": "IT HADN'T RAINED IN NINE DAYS",
+  "hook_seconds": 1.5,
+  "duration_seconds": 37,
+  "word_count": 93,
+  "scenes": 11,
+  "credits_estimate": 88,
+  "original_story": true,
+  "reused_footage": false,
+  "framed_as_true": false,
+  "disclosure_altered_content": true,
+  "music_licensed": true,
+  "checklist": {
+    "original_story": true,
+    "no_reused_assets": true,
+    "format_rotated": true,
+    "not_template_clone": true,
+    "no_real_person": true,
+    "disclosure_set": true,
+    "hook_in_first_2s": true,
+    "payoff_shown": true,
+    "character_consistent": true,
+    "captions_synced": true,
+    "audio_ok": true
+  }
+}
