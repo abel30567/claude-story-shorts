@@ -1,0 +1,29 @@
+{
+  "slug": "01-the-cane-at-the-crossing",
+  "title": "The light never waited for him",
+  "format": "kindness-beat",
+  "hook_text": "THE LIGHT NEVER WAITED FOR HIM",
+  "hook_seconds": 1.5,
+  "duration_seconds": 42,
+  "word_count": 106,
+  "scenes": 12,
+  "credits_estimate": 96,
+  "original_story": true,
+  "reused_footage": false,
+  "framed_as_true": false,
+  "disclosure_altered_content": true,
+  "music_licensed": true,
+  "checklist": {
+    "original_story": true,
+    "no_reused_assets": true,
+    "format_rotated": true,
+    "not_template_clone": true,
+    "no_real_person": true,
+    "disclosure_set": true,
+    "hook_in_first_2s": true,
+    "payoff_shown": true,
+    "character_consistent": true,
+    "captions_synced": true,
+    "audio_ok": true
+  }
+}
